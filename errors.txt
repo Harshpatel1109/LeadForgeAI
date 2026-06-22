@@ -1,0 +1,28 @@
+
+> leadforgeai@0.0.0 build
+> tsc -b && vite build
+
+src/pages/LeadHistory.tsx(17,3): error TS6133: 'ListFilter' is declared but its value is never read.
+src/pages/LeadHistory.tsx(20,3): error TS6133: 'ArrowRight' is declared but its value is never read.
+src/pages/LeadHistory.tsx(27,10): error TS1484: 'SearchLog' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/LeadHistory.tsx(27,21): error TS1484: 'Lead' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Pricing.tsx(3,10): error TS6133: 'CreditCard' is declared but its value is never read.
+src/pages/Pricing.tsx(3,22): error TS6133: 'Check' is declared but its value is never read.
+src/pages/Pricing.tsx(3,29): error TS6133: 'Sparkles' is declared but its value is never read.
+src/pages/Pricing.tsx(6,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Profile.tsx(7,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/pages/Profile.tsx(50,9): error TS6133: 'progressPercent' is declared but its value is never read.
+src/pages/Settings.tsx(4,15): error TS6133: 'SettingsIcon' is declared but its value is never read.
+src/pages/Settings.tsx(6,3): error TS6133: 'Layers' is declared but its value is never read.
+src/pages/Settings.tsx(7,3): error TS6133: 'Database' is declared but its value is never read.
+src/pages/Settings.tsx(9,3): error TS6133: 'Lock' is declared but its value is never read.
+src/pages/Settings.tsx(10,3): error TS6133: 'Check' is declared but its value is never read.
+src/services/aiService.ts(1,10): error TS1484: 'Lead' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/aiService.ts(1,16): error TS1484: 'SearchLog' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/aiService.ts(54,11): error TS6133: 'progressVal' is declared but its value is never read.
+src/services/auth.ts(1,10): error TS1484: 'User' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/auth.ts(25,24): error TS6133: 'password' is declared but its value is never read.
+src/services/auth.ts(42,41): error TS6133: 'password' is declared but its value is never read.
+src/services/exportService.ts(1,10): error TS1484: 'Lead' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/leadService.ts(1,10): error TS1484: 'Lead' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/services/leadService.ts(1,16): error TS1484: 'SearchLog' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
